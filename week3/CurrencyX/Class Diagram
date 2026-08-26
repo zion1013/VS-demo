@@ -3,7 +3,7 @@
 Based on my understanding of this project, I decided to develop a system that only the administrator can operate this system,
 customers can only view the current currency exchange rates. All other operations should be performed by the system administrator.
 including add a new customer,delete customers ,change the currency exchange rate with target currency,manage the currencies inventory and 
-manage transactions
+manage transactions.
 
 Classes
 1.Class Customers: This class has 2 attributes,customer id and customer name.This class has 3 methods.Methods add_cus,del_cus and view_cus
