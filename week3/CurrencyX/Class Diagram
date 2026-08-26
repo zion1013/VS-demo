@@ -1,5 +1,14 @@
 <img width="1238" height="1086" alt="Image" src="https://github.com/user-attachments/assets/5746b72b-b9b4-4257-8393-f932c114d156" />
 
+Based on the understanding of this project, i decided to develop a system that only the administrator can operate this system,
+customers only have the right to browse currently currencies exchange rate,any other work should be done by the system administrator,
+including add a new customer,delete customers ,change the currency exchange rate with target currency,manage the currencies inventory and 
+manage transactions
+
+According to the project,i defined 3 classes
+1.Class Customers: This class has 2 information,customer id and customer name.this class is responsible for customers to view currently 
+ exchange rate and for the customers to manage customers,like add a customer and delete a customer
+2.Class Currencies
 
 
 
