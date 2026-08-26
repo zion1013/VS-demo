@@ -1,15 +1,31 @@
 <img width="1238" height="1086" alt="Image" src="https://github.com/user-attachments/assets/5746b72b-b9b4-4257-8393-f932c114d156" />
 
-Based on the understanding of this project, i decided to develop a system that only the administrator can operate this system,
-customers only have the right to browse currently currencies exchange rate,any other work should be done by the system administrator,
+Based on my understanding of this project, I decided to develop a system that only the administrator can operate this system,
+customers can only view the current currency exchange rates. All other operations should be performed by the system administrator.
 including add a new customer,delete customers ,change the currency exchange rate with target currency,manage the currencies inventory and 
 manage transactions
 
-According to the project,i defined 3 classes
-1.Class Customers: This class has 2 information,customer id and customer name.this class is responsible for customers to view currently 
- exchange rate and for the customers to manage customers,like add a customer and delete a customer
-2.Class Currencies
+Classes
+1.Class Customers: This class has 2 attributes,customer id and customer name.This class has 3 methods.Methods add_cus,del_cus and view_cus
+are responsible for the administrator to manage customers.
+2.Class Currencies:This class has 4 attributes,currency name,target currency name ,rate and target currency inventory .
+This class has 3 methods.Add_cur and modify_curr_rate are responsible for administrator to manage the currently exchange rate list.
+View_curr_list is responsible for the administrator to manage the currencies exchange list.
+3.Class Transaction: This class has 6 attributes,transaction date,customer id,customer name,currency id ,target currency name and 
+transaction amount.It has 2 methods.Method transaction is responsible for performing currency exchange,the system will check the currency , 
+target currency and target currency inventory to determine whether the transaction can proceed.Method view_trans_list is to 
+help the system generate transaction records.
 
+Relationships:
+1.A Customer can perform multiple currency exchange transactions.So the relationship is 1 to many.
+2.One currency can be involved in multiple currency exchange transactions.So the relationship is 1 to many.
+
+Functions:
+Class Customers is to help the system to recognize if the system does have this client,if yes,then proceed to currently exchange rate list.
+after the customer chooses the currency he/she provide and the target currency,then proceed to convert function,at last ,the system will 
+record the transaction date,customer information,currency information and target currency information.
+on top of that,the system will automatically deduct the inventory of the target currency and add the inventory of the currency that the customer
+given
 
 
 
